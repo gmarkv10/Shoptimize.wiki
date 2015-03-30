@@ -1,7 +1,6 @@
-
 Prerequisites for running the tests:
--Android Studio installed.
--Robotium installed as external library. 
+- Android Studio installed.
+- Robotium installed as external library. 
 
 Running All Tests
 	In order to run testing suites for Shoptimize, ensure that Android Studio has correctly installed. Next, install Robotium as an external library for the project if it has not been installed already (it should come with the git repository.) Once both of these prerequisites have been met, perform the following steps to run the tests:
