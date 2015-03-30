@@ -19,6 +19,7 @@ Running All Tests
 
 Running Individual Tests
 	The process for running individual test suites is fairly similar to the process for running all test suites at once. Again, you'll need Robotium:
+
 1. Open the Shoptimize project in Android Studio.
 2. On the toolbar, click “Run”
 3. From the “Run” dropdown menu, click “Edit Configurations...”
