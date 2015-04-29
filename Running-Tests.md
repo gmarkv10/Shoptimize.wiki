@@ -12,10 +12,11 @@ Running All Tests
 5. A new configuration should have been created. Name it something descriptive.
 6. Navigate to the “General” tab of the configuration.
 7. Set the “Test” radio button to “All in Package”
-8. In the “Package” text field, enter “com.cs320.shoptimize.shoptimizeapp”
-9. In the “Specific instrumentation runner” text field, enter “android.test.InstrumentationTestRunner”
-10. Adjust the other settings to your own desired preferences.
-11. There is now a configuration for running all of the test suites for Shoptimize!
+8. Select "app" from the "Module" dropdown menu.
+9. In the “Package” text field, enter “com.cs320.shoptimize.shoptimizeapp”
+10. In the “Specific instrumentation runner” text field, enter “android.test.InstrumentationTestRunner”
+11. Adjust the other settings to your own desired preferences.
+12. There is now a configuration for running all of the test suites for Shoptimize!
 
 Running Individual Tests
 	The process for running individual test suites is fairly similar to the process for running all test suites at once. Again, you'll need Robotium:
@@ -27,7 +28,8 @@ Running Individual Tests
 5. A new configuration should have been created. Name it something descriptive.
 6. Navigate to the “General” tab of the configuration.
 7. Set the “Test” radio button to “Class”
-8. In the “Class” text field, enter the full name of the test class (this includes the package name) that you want to run.
-9. In the “Specific instrumentation runner” text field, enter “android.test.InstrumentationTestRunner”
-10. Adjust the other settings to your own desired preferences.
-11. There is now a configuration for running all of the test suites for Shoptimize!
+8. Select "app" from the "Module" dropdown menu.
+9. In the “Class” text field, enter the full name of the test class (this includes the package name) that you want to run.
+10. In the “Specific instrumentation runner” text field, enter “android.test.InstrumentationTestRunner”
+11. Adjust the other settings to your own desired preferences.
+12. There is now a configuration for running all of the test suites for Shoptimize!
